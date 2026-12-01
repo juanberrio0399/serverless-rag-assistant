@@ -11,8 +11,8 @@
     "test:workers": "vitest run"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.9.0",
+    "@cloudflare/vitest-plugin": "1.10.0",
     "vitest": "4.1.12",
-    "wrangler": "4.166.0"
+    "wrangler": "4.169.0"
   }
 }
